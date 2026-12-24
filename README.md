@@ -52,7 +52,8 @@ Currently exploring low level design
 **OS** | ![Linux](https://img.shields.io/static/v1?label=&message=Linux&color=424242&logo=linux&logoColor=white) [![Windows](https://custom-icon-badges.demolab.com/badge/Windows-0078D6?logo=windows11&logoColor=white)](#)
 **Version Control** | ![Git](https://img.shields.io/static/v1?label=&message=Git&color=E53935&logo=git&logoColor=white) ![GitHub](https://img.shields.io/static/v1?label=&message=GitHub&color=E53935&logo=github&logoColor=white)
 **Docs / Misc** | ![Markdown](https://img.shields.io/static/v1?label=&message=Markdown&color=546E7A&logo=markdown&logoColor=white) ![LaTeX](https://img.shields.io/static/v1?label=&message=LaTeX&color=546E7A&logo=latex&logoColor=white) ![Unreal Engine](https://img.shields.io/badge/unrealengine-%23313131.svg?style=plastic&color=546E7A&logo=unrealengine&logoColor=white)
-
+ 
+![EE](https://count.getloli.com/@Deagle2?theme=sketch-1&padding=7&offset=0&align=center&scale=1.0&pixelated=1&darkmode=auto)
   </p>
 </details></details>
 
@@ -65,5 +66,4 @@ Currently exploring low level design
 </p>
 <p align="center">
 
- 
 
