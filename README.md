@@ -66,4 +66,6 @@ Currently exploring low level design
 </p>
 <p align="center">
 
-
+<p align="center">
+  <img src="https://count.getloli.com/@Deagle2?theme=sketch-1&padding=7&offset=0&align=center&scale=1.0&pixelated=1&darkmode=auto" alt="Visitor Count" />
+</p>
